@@ -1,0 +1,1 @@
+<h1 style="color: red">esta es la seccion del pie</h1>
